@@ -6,10 +6,10 @@
     <description>Bulletin météo du soir et prévisions du lendemain</description>
     <language>fr-fr</language>
     <item>
-      <title>Météo Cognac : soirée et prévisions de demain, jusqu'à 12 degrés</title>
-      <description>Du côté de Cognac ce soir, la température est actuellement de 11 degrés. Demain, le temps sera du brouillard, avec une température minimale de 6 degrés et une maximale de 12 degrés. Demain, le vent soufflera jusqu'à 4 kilomètres heure, avec des rafales pouvant atteindre 10 kilomètres heure.</description>
-      <pubDate>Mon, 28 Dec 2026 20:27:40 +0000</pubDate>
-      <guid>meteo-soiree-1798489660.568769</guid>
+      <title>Météo Cognac : soirée et prévisions de demain, jusqu'à 10 degrés</title>
+      <description>Voici les prévisions pour ce soir à Cognac : la température est actuellement de 8 degrés. Demain, le temps sera de faibles pluies, avec une température minimale de 6 degrés et une maximale de 10 degrés. Le vent pourra atteindre 16 kilomètres heure demain, avec des rafales jusqu'à 33 kilomètres heure.</description>
+      <pubDate>Tue, 29 Dec 2026 03:18:53 +0000</pubDate>
+      <guid>meteo-soiree-1798514333.02643</guid>
     </item>
   </channel>
 </rss>
